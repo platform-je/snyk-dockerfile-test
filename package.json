@@ -9,6 +9,7 @@
   },
   "dependencies": {
     "express": "4.16.0",
-    "lodash": "4.17.11"
+    "lodash": "4.17.11",
+    "ms": "2.1.3"
   }
 }
